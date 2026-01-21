@@ -17,7 +17,7 @@
   - Matrix rank
   - Sparse and dense matrices
   - Special matrices (diagonal, symmetric, orthogonal)
-  
+    
 - **Determinants**
   - Properties of determinants
   - Calculation methods
